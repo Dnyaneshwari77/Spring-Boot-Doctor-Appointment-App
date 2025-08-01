@@ -1,0 +1,11 @@
+package com.doctor.appointment.app.repository;
+
+import com.doctor.appointment.app.model.Patient;
+import com.doctor.appointment.app.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface PatientRepository extends JpaRepository<Patient, Long> {
+    Optional<Patient> findByUserId(Long userId);
+}
